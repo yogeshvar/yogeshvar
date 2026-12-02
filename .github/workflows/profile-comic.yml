@@ -40,7 +40,7 @@ jobs:
           SHOW_TIMEZONE: "True"
           SHOW_LANGUAGE: "True"
           SHOW_EDITORS: "True"
-          SHOW_PROJECTS: "True"
+          SHOW_PROJECTS: "False"
           SHOW_OS: "True"
           SHOW_LANGUAGE_PER_REPO: "True"
           SHOW_TOTAL_CODE_TIME: "True"
