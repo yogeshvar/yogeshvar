@@ -1,10 +1,53 @@
-<h1>👋 Hi there, I'm Yogeshvar — aka Maggie</h1>
+<h1 align="center">Hi, I'm Yogeshvar <sub>(aka Maggie)</sub> 👋</h1>
 
-## Software Engineer
+<p align="center">
+  Software engineer who builds small, keyboard-first tools for the Mac and for AI coding agents.<br>
+  I like shipping things I use every day, then writing about how they work.
+</p>
 
-Just another software engineer who loves coding and tinkering with all things tech. This profile updates weekly, sharing a fun comic from my dev adventures along with coding stats.
+<p align="center">
+  <a href="https://yogeshvar.github.io"><img alt="Blog" src="https://img.shields.io/badge/blog-yogeshvar.github.io-6f42c1?style=flat-square"></a>
+  <a href="https://yogeshvar.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-yogeshvar.dev-0a7ea4?style=flat-square"></a>
+  <a href="https://github.com/yogeshvar/homebrew-tap"><img alt="Homebrew tap" src="https://img.shields.io/badge/brew-yogeshvar%2Ftap-f9a03f?style=flat-square&logo=homebrew&logoColor=white"></a>
+</p>
 
-## This week: a tiny comic
+## 🛠️ Things I've shipped
+
+| Project | What it does | Try it |
+|---|---|---|
+| [**Pullshelf**](https://github.com/yogeshvar/pullshelf) | A pull-down shelf for the Mac: terminal, clipboard history, files and notes, one two-finger pull away | `brew install --cask yogeshvar/tap/pullshelf` · [site](https://pullshelf.vercel.app) |
+| [**MaxNits**](https://github.com/yogeshvar/maxnits) | Menu bar app that unlocks full XDR brightness on MacBook Pro (up to ~1000 nits), with Battery Guard | `brew install yogeshvar/tap/maxnits` |
+| [**Open-Jev MCP**](https://github.com/yogeshvar/open-jev-mcp) | Every Claude Code prompt gets a second opinion from a local, LLM-planned probe (MCP + hooks) | [post](https://yogeshvar.github.io/posts/open-jev-mcp-every-prompt-gets-a-second-opinion.html) |
+| [**agent-hub**](https://github.com/yogeshvar/agent-hub) | Runs Claude Code, grok and opencode as parallel background workers on one always-on box | `hub usage` for plan limits |
+| [**mod-claude**](https://github.com/yogeshvar/mod-claude) | Claude Code mods: an agents sidebar and a compact context card | |
+| [**pi-voice-assistant**](https://github.com/yogeshvar/pi-voice-assistant) | Offline Raspberry Pi 5 voice assistant: animated face, local Whisper, Ollama and Piper | |
+| [**dotfiles**](https://github.com/yogeshvar/dotfiles) | Keyboard-first macOS: kitty, tmux, AeroSpace, sketchybar, LazyVim, and an Obsidian second brain that writes itself | one-command restore |
+
+## 📅 This week on GitHub
+
+<!-- THIS_WEEK_START -->
+**27 Nov – 4 Dec**
+
+- 🔨 **85 commits** and 1 pull request across 16 repos (51 of them in private repos)
+- 📂 Busiest public repos: [dotfiles](https://github.com/yogeshvar/dotfiles) (18), [agent-hub](https://github.com/yogeshvar/agent-hub) (4), [steamdeck](https://github.com/yogeshvar/steamdeck) (4), [maxnits](https://github.com/yogeshvar/maxnits) (1)
+- 🚀 Recent releases: [pullshelf v0.1.1](https://github.com/yogeshvar/pullshelf/releases/tag/v0.1.1) (29 Oct)
+- 🧰 Most-used languages in my public repos: TypeScript · Python · Lua · Shell · JavaScript · Swift
+<!-- THIS_WEEK_END -->
+
+## ✍️ Latest writing
+
+<!-- POSTS_START -->
+- [Pullshelf: A Little Shelf for My Mac](https://yogeshvar.github.io/posts/perch-a-little-shelf-for-my-mac.html)
+- [My Home AI Assistant: How My Hermes Setup Works](https://yogeshvar.github.io/posts/my-home-ai-assistant-hermes-setup.html)
+- [Open-Jev MCP: Every Prompt Gets a Second Opinion](https://yogeshvar.github.io/posts/open-jev-mcp-every-prompt-gets-a-second-opinion.html)
+- [From Cursor to Claude Code](https://yogeshvar.github.io/posts/from-cursor-to-claude-code.html)
+
+[More on the blog →](https://yogeshvar.github.io)
+<!-- POSTS_END -->
+
+## 🎨 This week's comic
+
+A Gemini-drawn strip about whatever I actually committed this week.
 
 <!-- COMIC_STORY_START -->
 ### The Ghost in the Machine
@@ -15,70 +58,8 @@ Just another software engineer who loves coding and tinkering with all things te
 
 <!-- COMIC_STORY_END -->
 
-*Earlier strips → [COMIC_BOOK.md](COMIC_BOOK.md)*
-<!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+*Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
 
-**I'm an Early 🐤** 
+---
 
-```text
-🌞 Morning                433 commits         ███████░░░░░░░░░░░░░░░░░░   27.11 % 
-🌆 Daytime                429 commits         ███████░░░░░░░░░░░░░░░░░░   26.86 % 
-🌃 Evening                318 commits         █████░░░░░░░░░░░░░░░░░░░░   19.91 % 
-🌙 Night                  417 commits         ███████░░░░░░░░░░░░░░░░░░   26.11 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   264 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-Tuesday                  316 commits         █████░░░░░░░░░░░░░░░░░░░░   19.79 % 
-Wednesday                230 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-Thursday                 182 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
-Friday                   158 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
-Saturday                 181 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
-Sunday                   266 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.66 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/New_York
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in TypeScript** 
-
-```text
-TypeScript               16 repos            ████████░░░░░░░░░░░░░░░░░   32.00 % 
-JavaScript               8 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
-Ruby                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-CSS                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-```
-
-
-
-
- Last Updated on 26/10/2026 17:06:17 UTC
-<!--END_SECTION:waka-->
-
-*Earlier strips → [COMIC_BOOK.md](COMIC_BOOK.md)*
-
+<sub>Updated every Monday by [a GitHub Action](.github/workflows/profile-comic.yml): [GitHub activity](scripts/github_activity.py) plus a [Gemini comic](scripts/generate_profile_comic.py). Private work only ever shows up as a count.</sub>

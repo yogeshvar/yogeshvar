@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fetch WakaTime stats, ask Gemini (text) for a 3-panel comic script, then
+Read this week's GitHub activity (scripts/.week_facts.json), ask Gemini (text) for a 3-panel comic script, then
 generate each panel with a Gemini image model via the google-genai SDK.
 Updates README between COMIC_STORY delimiters and writes assets/comic/latest/*.png.
 When the ISO calendar week changes, archives the previous strip to assets/comic/archive/{issue}/
@@ -20,8 +20,6 @@ import os
 import random
 import shutil
 import sys
-import urllib.error
-import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -38,7 +36,8 @@ SNAPSHOTS_DIR = ARCHIVE_DIR / "snapshots"
 CHARACTER_BIBLE_FILE = ROOT / "assets" / "comic" / "character_bible.txt"
 CHARACTER_REFERENCE_FILE = ROOT / "assets" / "comic" / "character_reference.png"
 META_NAME = "meta.json"
-HASH_FILE = ROOT / ".github" / ".last_wakatime_hash"
+HASH_FILE = ROOT / ".github" / ".last_activity_hash"
+WEEK_FACTS = ROOT / "scripts" / ".week_facts.json"  # written by scripts/github_activity.py
 
 # Fallback if character_bible.txt is missing (still: no glasses).
 DEFAULT_CHARACTER_BIBLE = (
@@ -84,27 +83,6 @@ def die(msg: str, code: int = 1) -> None:
 
 def _truthy_env(name: str) -> bool:
     return os.environ.get(name, "").strip().lower() in ("1", "true", "yes")
-
-
-def http_json_get_soft(url: str, headers: dict[str, str]) -> dict | None:
-    req = urllib.request.Request(url, headers=headers, method="GET")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            body = resp.read().decode("utf-8")
-    except urllib.error.HTTPError as e:
-        print(f"WakaTime HTTP {e.code} (will try placeholder stats if needed).", file=sys.stderr)
-        return None
-    except urllib.error.URLError as e:
-        print(f"WakaTime request failed: {e}", file=sys.stderr)
-        return None
-    return json.loads(body) if body else None
-
-
-def wakatime_stats_soft(api_key: str) -> dict | None:
-    url = "https://wakatime.com/api/v1/users/current/stats/last_7_days"
-    token = base64.b64encode(f"{api_key}:".encode()).decode()
-    headers = {"Authorization": f"Basic {token}"}
-    return http_json_get_soft(url, headers)
 
 
 # Synthetic "last 7 days" shapes for first-week / empty API / local testing.
@@ -378,37 +356,6 @@ def gemini_image_png(
     die(_no_image_error_detail(model, resp))
 
 
-def facts_from_wakatime(stats: dict) -> dict:
-    data = stats.get("data") or {}
-    langs = []
-    for row in data.get("languages") or []:
-        name = row.get("name")
-        if not name:
-            continue
-        langs.append(
-            {
-                "name": name,
-                "percent": row.get("percent"),
-                "text": row.get("text"),
-            }
-        )
-    langs = sorted(
-        langs, key=lambda x: float(x.get("percent") or 0), reverse=True
-    )[:8]
-    editors = [
-        {"name": e.get("name"), "percent": e.get("percent")}
-        for e in (data.get("editors") or [])[:5]
-        if e.get("name")
-    ]
-    return {
-        "total_seconds": data.get("total_seconds"),
-        "daily_average_seconds": data.get("daily_average"),
-        "human_readable_total": data.get("human_readable_total"),
-        "languages": langs,
-        "editors": editors,
-    }
-
-
 def current_issue_id() -> str:
     d = datetime.now(timezone.utc).date()
     y, w, _ = d.isocalendar()
@@ -540,7 +487,6 @@ def replace_delimited_block(readme: str, new_inner: str) -> str:
 
 def main() -> None:
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    waka_key = os.environ.get("WAKATIME_API_KEY", "").strip()
     if not gemini_key:
         die("GEMINI_API_KEY is required")
     client = make_genai_client(gemini_key)
@@ -559,22 +505,11 @@ def main() -> None:
         facts = pick_fallback_facts()
         used_placeholder = True
         print("Using random demo stats (COMIC_USE_PLACEHOLDER).", file=sys.stderr)
-    elif not waka_key:
-        facts = pick_fallback_facts()
-        used_placeholder = True
-        print("No WAKATIME_API_KEY; using random demo stats.", file=sys.stderr)
+    elif WEEK_FACTS.is_file():
+        facts = json.loads(WEEK_FACTS.read_text(encoding="utf-8"))
     else:
-        stats = wakatime_stats_soft(waka_key)
-        if stats is None:
-            facts = pick_fallback_facts()
-            used_placeholder = True
-            print("WakaTime request failed; using random demo stats.", file=sys.stderr)
-        else:
-            facts = facts_from_wakatime(stats)
-            if facts_are_sparse(facts):
-                facts = pick_fallback_facts()
-                used_placeholder = True
-                print("WakaTime stats empty or zero; using random demo stats.", file=sys.stderr)
+        print(f"No {WEEK_FACTS.name} (run scripts/github_activity.py first); skipping the comic.", file=sys.stderr)
+        return
 
     facts_clean = {k: v for k, v in facts.items() if not str(k).startswith("_")}
     payload = json.dumps(facts_clean, indent=2)
@@ -585,7 +520,7 @@ def main() -> None:
     prev_issue = (prev_meta.get("issue") or "").strip() if prev_meta else ""
     same_week_as_last_run = prev_meta is not None and prev_issue == issue_id
     # Only skip when stats match *and* we're still in the same ISO week as meta.json.
-    # Otherwise a new week with identical WakaTime data would exit early and never
+    # Otherwise a new week with identical activity would exit early and never
     # archive the previous strip into COMIC_BOOK / assets/comic/archive/.
     if (
         not force
@@ -594,7 +529,7 @@ def main() -> None:
         and HASH_FILE.read_text().strip() == h
         and same_week_as_last_run
     ):
-        print("WakaTime stats unchanged; skipping comic regeneration.")
+        print("Activity unchanged; skipping comic regeneration.")
         print("Set COMIC_FORCE=1 to regenerate anyway.", file=sys.stderr)
         return
 
@@ -611,7 +546,10 @@ def main() -> None:
         archive_strip_and_append_book(owner, repo, branch, prev_meta)
 
     system_instructions = """You are writing a short funny 3-panel developer comic for a GitHub profile.
-The humor must be grounded ONLY in the JSON stats provided (languages, time, editors). No invented employers or projects.
+The humor must be grounded ONLY in the developer's GitHub activity JSON below: commit counts, the PUBLIC repos they worked on
+(names, descriptions, commit messages), recent releases and languages. Riff on what they actually built or fixed this week.
+Private work appears only as a count: never guess or invent what it was. No invented employers, clients or projects.
+A quiet week (few or zero commits) is fine material too.
 
 The main character's appearance is fixed by the project (same person every week): a cartoon developer with NO glasses. Never describe or imply glasses, sunglasses, or eyewear. Refer to them as "the developer" or "they".
 
@@ -631,11 +569,11 @@ Rules:
     demo_note = ""
     if used_placeholder:
         demo_note = (
-            "\nNOTE: These stats are fictional demo/placeholder data (e.g. first week of WakaTime or CI testing). "
+            "\nNOTE: These stats are fictional demo/placeholder data (CI testing). "
             "Still treat the numbers and language names literally for jokes.\n"
         )
 
-    user_msg = f"{system_instructions}{demo_note}\n\nSTATS_JSON:\n{payload}"
+    user_msg = f"{system_instructions}{demo_note}\n\nACTIVITY_JSON:\n{payload}"
     comic = fetch_comic_plan(client, user_msg)
     panels = comic.get("panels") or []
     if len(panels) != 3:
@@ -694,7 +632,7 @@ Rules:
     if used_placeholder:
         if HASH_FILE.exists():
             HASH_FILE.unlink()
-            print("Cleared WakaTime hash file (demo run).", file=sys.stderr)
+            print("Cleared activity hash file (demo run).", file=sys.stderr)
     else:
         HASH_FILE.parent.mkdir(parents=True, exist_ok=True)
         HASH_FILE.write_text(h, encoding="utf-8")
