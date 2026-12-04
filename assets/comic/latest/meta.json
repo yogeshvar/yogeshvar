@@ -1,15 +1,15 @@
 {
-  "issue": "2026-W22",
-  "title": "The Ghost in the Machine",
+  "issue": "2026-12-03",
+  "title": "The 1:57am Just One More Prompt",
   "panels": [
     {
-      "caption": "My commit history for the week is a testament to my profound dedication... to not coding."
+      "caption": "Evening me: one quick fix with my AI buddy, then straight to bed. Very responsible."
     },
     {
-      "caption": "My WakaTime summary for the week: a perfect zero across all metrics. Peak efficiency achieved!"
+      "caption": "Twenty-seven Bash calls later, the robot and I were both just typing stuff and hoping."
     },
     {
-      "caption": "I've mastered the art of not coding in 0 languages, across 0 editors. What's your superpower?"
+      "caption": "It's 1:57am, I've used half my weekly limit, and I just whispered 'one more prompt.'"
     }
   ]
 }

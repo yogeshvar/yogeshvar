@@ -47,3 +47,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 | *Behold, the epic coding marathon of 12 hours and 14 minutes!* | *Sometimes, exploring new languages feels less like an adventure and more like... well, less.* | *The "Unknown Editor" remains the most challenging bug to debug.* |
 ---
 
+
+## 2026-W22 — The Ghost in the Machine
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-W22/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-W22/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-W22/3.png) |
+|:---:|:---:|:---:|
+| *My commit history for the week is a testament to my profound dedication... to not coding.* | *My WakaTime summary for the week: a perfect zero across all metrics. Peak efficiency achieved!* | *I've mastered the art of not coding in 0 languages, across 0 editors. What's your superpower?* |
+---

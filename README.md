@@ -26,12 +26,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**27 Nov – 4 Dec**
+**Thursday 3 December 2026**
 
-- 🔨 **85 commits** and 1 pull request across 16 repos (51 of them in private repos)
-- 📂 Busiest public repos: [dotfiles](https://github.com/yogeshvar/dotfiles) (18), [agent-hub](https://github.com/yogeshvar/agent-hub) (4), [steamdeck](https://github.com/yogeshvar/steamdeck) (4), [maxnits](https://github.com/yogeshvar/maxnits) (1)
-- 🚀 Recent releases: [pullshelf v0.1.1](https://github.com/yogeshvar/pullshelf/releases/tag/v0.1.1) (29 Oct)
-- 🧰 Most-used languages in my public repos: TypeScript · Python · Lua · Shell · JavaScript · Swift
+- 🤖 **3 Claude Code sessions** · 14 prompts · 162k tokens written · 48% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -50,12 +47,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### The Ghost in the Machine
+### The 1:57am Just One More Prompt
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796356859) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796356859) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796356859) |
 |:---:|:---:|:---:|
-| *My commit history for the week is a testament to my profound dedication... to not coding.* | *My WakaTime summary for the week: a perfect zero across all metrics. Peak efficiency achieved!* | *I've mastered the art of not coding in 0 languages, across 0 editors. What's your superpower?* |
-
+| *Evening me: one quick fix with my AI buddy, then straight to bed. Very responsible.* | *Twenty-seven Bash calls later, the robot and I were both just typing stuff and hoping.* | *It's 1:57am, I've used half my weekly limit, and I just whispered 'one more prompt.'* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
