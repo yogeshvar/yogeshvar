@@ -23,7 +23,7 @@
 | [**pi-voice-assistant**](https://github.com/yogeshvar/pi-voice-assistant) | Offline Raspberry Pi 5 voice assistant: animated face, local Whisper, Ollama and Piper | |
 | [**dotfiles**](https://github.com/yogeshvar/dotfiles) | Keyboard-first macOS: kitty, tmux, AeroSpace, sketchybar, LazyVim, and an Obsidian second brain that writes itself | one-command restore |
 
-## 📅 This week on GitHub
+## 🤖 This week with my AI assistants
 
 <!-- THIS_WEEK_START -->
 **27 Nov – 4 Dec**
@@ -47,7 +47,7 @@
 
 ## 🎨 This week's comic
 
-A Gemini-drawn strip about whatever I actually committed this week.
+A strip about my week, drawn every Monday: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
 ### The Ghost in the Machine
@@ -62,4 +62,4 @@ A Gemini-drawn strip about whatever I actually committed this week.
 
 ---
 
-<sub>Updated every Monday by [a GitHub Action](.github/workflows/profile-comic.yml): [GitHub activity](scripts/github_activity.py) plus a [Gemini comic](scripts/generate_profile_comic.py). Private work only ever shows up as a count.</sub>
+<sub>Made every Monday on my Mac by [`life-comic`](https://github.com/yogeshvar/dotfiles/blob/master/bin/life-comic): my AI-tool usage and a vague summary of my week go in, the strip comes out. Private details never leave the machine.</sub>
