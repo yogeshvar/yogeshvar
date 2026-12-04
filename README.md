@@ -16,7 +16,7 @@
 | Project | What it does | Try it |
 |---|---|---|
 | [**Pullshelf**](https://github.com/yogeshvar/pullshelf) | A pull-down shelf for the Mac: terminal, clipboard history, files and notes, one two-finger pull away | `brew install --cask yogeshvar/tap/pullshelf` · [site](https://pullshelf.vercel.app) |
-| [**MaxNits**](https://github.com/yogeshvar/maxnits) | Menu bar app that unlocks full XDR brightness on MacBook Pro (up to ~1000 nits), with Battery Guard | `brew install yogeshvar/tap/maxnits` |
+| [**MaxNits**](https://github.com/yogeshvar/maxnits) | Menu bar app that unlocks full XDR brightness on MacBook Pro (up to ~1000 nits), with Battery Guard | `brew install --cask yogeshvar/tap/maxnits` |
 | [**Open-Jev MCP**](https://github.com/yogeshvar/open-jev-mcp) | Every Claude Code prompt gets a second opinion from a local, LLM-planned probe (MCP + hooks) | [post](https://yogeshvar.github.io/posts/open-jev-mcp-every-prompt-gets-a-second-opinion.html) |
 | [**agent-hub**](https://github.com/yogeshvar/agent-hub) | Runs Claude Code, grok and opencode as parallel background workers on one always-on box | `hub usage` for plan limits |
 | [**mod-claude**](https://github.com/yogeshvar/mod-claude) | Claude Code mods: an agents sidebar and a compact context card | |
