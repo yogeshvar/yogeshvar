@@ -17,6 +17,7 @@
 |---|---|---|
 | [**Pullshelf**](https://github.com/yogeshvar/pullshelf) | A pull-down shelf for the Mac: terminal, clipboard history, files and notes, one two-finger pull away | `brew install --cask yogeshvar/tap/pullshelf` · [site](https://pullshelf.vercel.app) |
 | [**MaxNits**](https://github.com/yogeshvar/maxnits) | Menu bar app that unlocks full XDR brightness on MacBook Pro (up to ~1000 nits), with Battery Guard | `brew install --cask yogeshvar/tap/maxnits` · [site](https://maxnits.vercel.app) |
+| [**Lockshelf**](https://github.com/yogeshvar/lockshelf) | Menu bar app and command for API keys and `.env` files: encrypted on your machine, unlocked with Touch ID, synced through your own private repo | `brew install --cask yogeshvar/tap/lockshelf` · [site](https://yogeshvar.github.io/lockshelf.html) |
 
 ## 🤖 My day with AI assistants
 
