@@ -23,7 +23,7 @@
 | [**pi-voice-assistant**](https://github.com/yogeshvar/pi-voice-assistant) | Offline Raspberry Pi 5 voice assistant: animated face, local Whisper, Ollama and Piper | |
 | [**dotfiles**](https://github.com/yogeshvar/dotfiles) | Keyboard-first macOS: kitty, tmux, AeroSpace, sketchybar, LazyVim, and an Obsidian second brain that writes itself | one-command restore |
 
-## 🤖 This week with my AI assistants
+## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
 **27 Nov – 4 Dec**
@@ -45,9 +45,9 @@
 [More on the blog →](https://yogeshvar.github.io)
 <!-- POSTS_END -->
 
-## 🎨 This week's comic
+## 🎨 Today's comic
 
-A strip about my week, drawn every Monday: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
+A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
 ### The Ghost in the Machine
@@ -62,4 +62,4 @@ A strip about my week, drawn every Monday: Claude writes the joke from how I use
 
 ---
 
-<sub>Made every Monday on my Mac by [`life-comic`](https://github.com/yogeshvar/dotfiles/blob/master/bin/life-comic): my AI-tool usage and a vague summary of my week go in, the strip comes out. Private details never leave the machine.</sub>
+<sub>Made every evening on my Mac by [`life-comic`](https://github.com/yogeshvar/dotfiles/blob/master/bin/life-comic): my AI-tool usage and a vague summary of my day go in, the strip comes out. Private details never leave the machine.</sub>

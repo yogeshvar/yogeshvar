@@ -1,6 +1,6 @@
-# Weekly dev comic — archive
+# Comic archive
 
-The [profile README](README.md) shows the **latest** strip. Chapters below list **weekly** strips (when the ISO week changes) and **snapshots** (an earlier version saved before a same-week regeneration). Images load from `assets/comic/archive/…` via raw GitHub URLs.
+The [profile README](README.md) shows the **latest** strip. Earlier strips are below, oldest first: weekly strips until December 2026, daily ones (made on my Mac by `life-comic`) after that. Images load from `assets/comic/archive/…`.
 
 ---
 
