@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-03",
-  "title": "The 1:57am Just One More Prompt",
+  "issue": "2026-12-04",
+  "title": "Portable Everything",
   "panels": [
     {
-      "caption": "Evening me: one quick fix with my AI buddy, then straight to bed. Very responsible."
+      "caption": "Friday plan: untangle one dotfiles repo. How hard could it be? Famous last words."
     },
     {
-      "caption": "Twenty-seven Bash calls later, the robot and I were both just typing stuff and hoping."
+      "caption": "Twelve Grok sessions and a home-grown secrets store later, it's 12:32am and I'm still tidying."
     },
     {
-      "caption": "It's 1:57am, I've used half my weekly limit, and I just whispered 'one more prompt.'"
+      "caption": "Everything is portable now. Except me, I can't move. Also 56% of my weekly limit is gone."
     }
   ]
 }

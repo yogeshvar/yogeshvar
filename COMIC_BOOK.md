@@ -54,3 +54,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *My commit history for the week is a testament to my profound dedication... to not coding.* | *My WakaTime summary for the week: a perfect zero across all metrics. Peak efficiency achieved!* | *I've mastered the art of not coding in 0 languages, across 0 editors. What's your superpower?* |
 ---
+
+## 2026-12-03 — The 1:57am Just One More Prompt
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-03/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-03/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-03/3.png) |
+|:---:|:---:|:---:|
+| *Evening me: one quick fix with my AI buddy, then straight to bed. Very responsible.* | *Twenty-seven Bash calls later, the robot and I were both just typing stuff and hoping.* | *It's 1:57am, I've used half my weekly limit, and I just whispered 'one more prompt.'* |
+---
