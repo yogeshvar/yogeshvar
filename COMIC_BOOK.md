@@ -61,3 +61,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Evening me: one quick fix with my AI buddy, then straight to bed. Very responsible.* | *Twenty-seven Bash calls later, the robot and I were both just typing stuff and hoping.* | *It's 1:57am, I've used half my weekly limit, and I just whispered 'one more prompt.'* |
 ---
+
+## 2026-12-04 — Portable Everything
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-04/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-04/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-04/3.png) |
+|:---:|:---:|:---:|
+| *Friday plan: untangle one dotfiles repo. How hard could it be? Famous last words.* | *Twelve Grok sessions and a home-grown secrets store later, it's 12:32am and I'm still tidying.* | *Everything is portable now. Except me, I can't move. Also 56% of my weekly limit is gone.* |
+---

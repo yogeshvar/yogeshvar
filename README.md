@@ -22,10 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Friday 4 December 2026**
+**Saturday 5 December 2026**
 
-- 🤖 **5 Claude Code sessions** · 11 prompts · 130k tokens written · 56% of the weekly limit used so far · up past midnight (3 late sessions) · favourite tool: Bash
-- 🦖 **12 Grok sessions** · 28 turns · 40.2M tokens · grok-4.7-build
+- 🤖 **5 Claude Code sessions** · 25 prompts · 264k tokens written · 0% of the weekly limit used so far · last prompt at 20:09 · favourite tool: Bash
+- 🦖 **2 Grok sessions** · 0 tokens · grok-4.7
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Portable Everything
+### Robots on Parade
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796446655) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796446655) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796446655) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796522573) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796522573) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796522573) |
 |:---:|:---:|:---:|
-| *Friday plan: untangle one dotfiles repo. How hard could it be? Famous last words.* | *Twelve Grok sessions and a home-grown secrets store later, it's 12:32am and I'm still tidying.* | *Everything is portable now. Except me, I can't move. Also 56% of my weekly limit is gone.* |
+| *Saturday plan: teach my robot helpers to wave their arms and show progress. Simple, right?* | *Then I tidied the whole workshop, wired three AIs into one toolbox, and rebuilt my Mac. Bash ran 66 times.* | *The robots now wave beautifully. My Mac is mostly rebuilt. I am mostly fine.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

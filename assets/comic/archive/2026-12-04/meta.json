@@ -1,0 +1,15 @@
+{
+  "issue": "2026-12-04",
+  "title": "Portable Everything",
+  "panels": [
+    {
+      "caption": "Friday plan: untangle one dotfiles repo. How hard could it be? Famous last words."
+    },
+    {
+      "caption": "Twelve Grok sessions and a home-grown secrets store later, it's 12:32am and I'm still tidying."
+    },
+    {
+      "caption": "Everything is portable now. Except me, I can't move. Also 56% of my weekly limit is gone."
+    }
+  ]
+}
