@@ -22,10 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Saturday 5 December 2026**
+**Sunday 6 December 2026**
 
-- 🤖 **5 Claude Code sessions** · 25 prompts · 264k tokens written · 0% of the weekly limit used so far · last prompt at 20:09 · favourite tool: Bash
-- 🦖 **2 Grok sessions** · 0 tokens · grok-4.7
+- 🤖 **3 Claude Code sessions** · 12 prompts · 161k tokens written · 8% of the weekly limit used so far · last prompt at 17:29 · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Robots on Parade
+### Original Idea, Do Not Search
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796522573) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796522573) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796522573) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796608953) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796608953) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796608953) |
 |:---:|:---:|:---:|
-| *Saturday plan: teach my robot helpers to wave their arms and show progress. Simple, right?* | *Then I tidied the whole workshop, wired three AIs into one toolbox, and rebuilt my Mac. Bash ran 66 times.* | *The robots now wave beautifully. My Mac is mostly rebuilt. I am mostly fine.* |
+| *Sunday plan: build my brilliant game idea. Nobody has EVER thought of this.* | *Also built 30 skits and queued them everywhere. I am now a media empire in socks.* | *Then I checked if anyone beat me to the game. 27 Bash calls, zero courage to scroll down.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

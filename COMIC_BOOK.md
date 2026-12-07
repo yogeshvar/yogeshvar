@@ -68,3 +68,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Friday plan: untangle one dotfiles repo. How hard could it be? Famous last words.* | *Twelve Grok sessions and a home-grown secrets store later, it's 12:32am and I'm still tidying.* | *Everything is portable now. Except me, I can't move. Also 56% of my weekly limit is gone.* |
 ---
+
+## 2026-12-05 — Robots on Parade
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-05/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-05/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-05/3.png) |
+|:---:|:---:|:---:|
+| *Saturday plan: teach my robot helpers to wave their arms and show progress. Simple, right?* | *Then I tidied the whole workshop, wired three AIs into one toolbox, and rebuilt my Mac. Bash ran 66 times.* | *The robots now wave beautifully. My Mac is mostly rebuilt. I am mostly fine.* |
+---
