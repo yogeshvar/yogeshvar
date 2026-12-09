@@ -22,9 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Sunday 6 December 2026**
+**Tuesday 8 December 2026**
 
-- 🤖 **3 Claude Code sessions** · 12 prompts · 161k tokens written · 8% of the weekly limit used so far · last prompt at 17:29 · favourite tool: Bash
+- 🤖 **2 Claude Code sessions** · 10 prompts · 69k tokens written · 12% of the weekly limit used so far · last prompt at 19:31 · favourite tool: Bash
+- 🦖 **1 Grok session** · 0 tokens · grok-4.7
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Original Idea, Do Not Search
+### Employee of the Zero Turns
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796608953) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796608953) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796608953) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796782267) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796782267) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796782267) |
 |:---:|:---:|:---:|
-| *Sunday plan: build my brilliant game idea. Nobody has EVER thought of this.* | *Also built 30 skits and queued them everywhere. I am now a media empire in socks.* | *Then I checked if anyone beat me to the game. 27 Bash calls, zero courage to scroll down.* |
+| *Opened two AI tools today. Big plans. I was basically running a whole engineering department.* | *Claude ran Bash 10 times and edited things. Grok clocked in and I never said a word to it.* | *Logged off at 19:31 feeling efficient. Grok is still waiting for its first task. I am a terrible manager.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

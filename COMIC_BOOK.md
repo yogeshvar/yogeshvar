@@ -75,3 +75,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Saturday plan: teach my robot helpers to wave their arms and show progress. Simple, right?* | *Then I tidied the whole workshop, wired three AIs into one toolbox, and rebuilt my Mac. Bash ran 66 times.* | *The robots now wave beautifully. My Mac is mostly rebuilt. I am mostly fine.* |
 ---
+
+## 2026-12-06 — Original Idea, Do Not Search
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-06/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-06/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-06/3.png) |
+|:---:|:---:|:---:|
+| *Sunday plan: build my brilliant game idea. Nobody has EVER thought of this.* | *Also built 30 skits and queued them everywhere. I am now a media empire in socks.* | *Then I checked if anyone beat me to the game. 27 Bash calls, zero courage to scroll down.* |
+---
