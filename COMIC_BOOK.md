@@ -82,3 +82,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Sunday plan: build my brilliant game idea. Nobody has EVER thought of this.* | *Also built 30 skits and queued them everywhere. I am now a media empire in socks.* | *Then I checked if anyone beat me to the game. 27 Bash calls, zero courage to scroll down.* |
 ---
+
+## 2026-12-08 — Employee of the Zero Turns
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-08/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-08/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-08/3.png) |
+|:---:|:---:|:---:|
+| *Opened two AI tools today. Big plans. I was basically running a whole engineering department.* | *Claude ran Bash 10 times and edited things. Grok clocked in and I never said a word to it.* | *Logged off at 19:31 feeling efficient. Grok is still waiting for its first task. I am a terrible manager.* |
+---

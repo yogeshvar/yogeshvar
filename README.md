@@ -22,9 +22,8 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Tuesday 8 December 2026**
+**Wednesday 9 December 2026**
 
-- 🤖 **2 Claude Code sessions** · 10 prompts · 69k tokens written · 12% of the weekly limit used so far · last prompt at 19:31 · favourite tool: Bash
 - 🦖 **1 Grok session** · 0 tokens · grok-4.7
 <!-- THIS_WEEK_END -->
 
@@ -44,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Employee of the Zero Turns
+### The Quietest Wednesday
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796782267) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796782267) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796782267) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796869642) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796869642) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796869642) |
 |:---:|:---:|:---:|
-| *Opened two AI tools today. Big plans. I was basically running a whole engineering department.* | *Claude ran Bash 10 times and edited things. Grok clocked in and I never said a word to it.* | *Logged off at 19:31 feeling efficient. Grok is still waiting for its first task. I am a terrible manager.* |
+| *Big day. I opened Grok, stared at it with confidence, and prepared to be brilliant.* | *Then I took exactly 0 turns. We just sort of looked at each other.* | *Still, 17% of my weekly Claude limit is gone, and today I never even said hi. Is it eating snacks?* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
