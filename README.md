@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Wednesday 9 December 2026**
+**Saturday 12 December 2026**
 
-- 🦖 **1 Grok session** · 0 tokens · grok-4.7
+- 🤖 **2 Claude Code sessions** · 7 prompts · 97k tokens written · 0% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### The Quietest Wednesday
+### Saturday Night Fever (Terminal Edition)
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1796869642) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1796869642) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1796869642) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797127280) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797127280) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797127280) |
 |:---:|:---:|:---:|
-| *Big day. I opened Grok, stared at it with confidence, and prepared to be brilliant.* | *Then I took exactly 0 turns. We just sort of looked at each other.* | *Still, 17% of my weekly Claude limit is gone, and today I never even said hi. Is it eating snacks?* |
+| *Saturday night. Plans: none. Okay, one quick prompt to Claude, then I'm done. Famous last words.* | *Seven prompts and 13 Bash calls later, the clock says it's almost 2am. Past midnight, twice.* | *Weekly limit used: zero percent. Turns out my real limit is bedtime, and I blew right past it.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

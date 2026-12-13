@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-09",
-  "title": "The Quietest Wednesday",
+  "issue": "2026-12-12",
+  "title": "Saturday Night Fever (Terminal Edition)",
   "panels": [
     {
-      "caption": "Big day. I opened Grok, stared at it with confidence, and prepared to be brilliant."
+      "caption": "Saturday night. Plans: none. Okay, one quick prompt to Claude, then I'm done. Famous last words."
     },
     {
-      "caption": "Then I took exactly 0 turns. We just sort of looked at each other."
+      "caption": "Seven prompts and 13 Bash calls later, the clock says it's almost 2am. Past midnight, twice."
     },
     {
-      "caption": "Still, 17% of my weekly Claude limit is gone, and today I never even said hi. Is it eating snacks?"
+      "caption": "Weekly limit used: zero percent. Turns out my real limit is bedtime, and I blew right past it."
     }
   ]
 }
