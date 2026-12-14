@@ -96,3 +96,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Big day. I opened Grok, stared at it with confidence, and prepared to be brilliant.* | *Then I took exactly 0 turns. We just sort of looked at each other.* | *Still, 17% of my weekly Claude limit is gone, and today I never even said hi. Is it eating snacks?* |
 ---
+
+## 2026-12-12 — Saturday Night Fever (Terminal Edition)
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-12/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-12/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-12/3.png) |
+|:---:|:---:|:---:|
+| *Saturday night. Plans: none. Okay, one quick prompt to Claude, then I'm done. Famous last words.* | *Seven prompts and 13 Bash calls later, the clock says it's almost 2am. Past midnight, twice.* | *Weekly limit used: zero percent. Turns out my real limit is bedtime, and I blew right past it.* |
+---

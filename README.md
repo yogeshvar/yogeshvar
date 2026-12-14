@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Saturday 12 December 2026**
+**Sunday 13 December 2026**
 
-- 🤖 **2 Claude Code sessions** · 7 prompts · 97k tokens written · 0% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
+- 🤖 **3 Claude Code sessions** · 23 prompts · 474k tokens written · 12% of the weekly limit used so far · up past midnight (1 late session) · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Saturday Night Fever (Terminal Edition)
+### Umbrella, Meet Drone
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797127280) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797127280) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797127280) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797213718) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797213718) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797213718) |
 |:---:|:---:|:---:|
-| *Saturday night. Plans: none. Okay, one quick prompt to Claude, then I'm done. Famous last words.* | *Seven prompts and 13 Bash calls later, the clock says it's almost 2am. Past midnight, twice.* | *Weekly limit used: zero percent. Turns out my real limit is bedtime, and I blew right past it.* |
+| *Sunday plan: design tiny pods a drone can drop into a forest canopy. Easy. Just 3 sessions.* | *My big umbrella idea was lovely. The drone said it could carry roughly a sandwich.* | *Ranked five designs, pitched the hook first, and it's 12 minutes past midnight. Worth it.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
