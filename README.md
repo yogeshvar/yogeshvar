@@ -22,9 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Sunday 13 December 2026**
+**Monday 14 December 2026**
 
-- 🤖 **3 Claude Code sessions** · 23 prompts · 474k tokens written · 12% of the weekly limit used so far · up past midnight (1 late session) · favourite tool: Bash
+- 🤖 **2 Claude Code sessions** · 28 prompts · 522k tokens written · 37% of the weekly limit used so far · up past midnight (1 late session) · favourite tool: Bash
+- 🦖 **1 Grok session** · 1 turn · 7.8M tokens · grok-4.7-build
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Umbrella, Meet Drone
+### Borrowed Time
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797213718) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797213718) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797213718) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797306021) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797306021) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797306021) |
 |:---:|:---:|:---:|
-| *Sunday plan: design tiny pods a drone can drop into a forest canopy. Easy. Just 3 sessions.* | *My big umbrella idea was lovely. The drone said it could carry roughly a sandwich.* | *Ranked five designs, pitched the hook first, and it's 12 minutes past midnight. Worth it.* |
+| *Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient.* | *The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends.* | *It's 4:50am. I understand ownership now. I just no longer own my sleep schedule.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

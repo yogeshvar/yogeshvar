@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-13",
-  "title": "Umbrella, Meet Drone",
+  "issue": "2026-12-14",
+  "title": "Borrowed Time",
   "panels": [
     {
-      "caption": "Sunday plan: design tiny pods a drone can drop into a forest canopy. Easy. Just 3 sessions."
+      "caption": "Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient."
     },
     {
-      "caption": "My big umbrella idea was lovely. The drone said it could carry roughly a sandwich."
+      "caption": "The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends."
     },
     {
-      "caption": "Ranked five designs, pitched the hook first, and it's 12 minutes past midnight. Worth it."
+      "caption": "It's 4:50am. I understand ownership now. I just no longer own my sleep schedule."
     }
   ]
 }

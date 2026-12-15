@@ -103,3 +103,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Saturday night. Plans: none. Okay, one quick prompt to Claude, then I'm done. Famous last words.* | *Seven prompts and 13 Bash calls later, the clock says it's almost 2am. Past midnight, twice.* | *Weekly limit used: zero percent. Turns out my real limit is bedtime, and I blew right past it.* |
 ---
+
+## 2026-12-13 — Umbrella, Meet Drone
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-13/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-13/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-13/3.png) |
+|:---:|:---:|:---:|
+| *Sunday plan: design tiny pods a drone can drop into a forest canopy. Easy. Just 3 sessions.* | *My big umbrella idea was lovely. The drone said it could carry roughly a sandwich.* | *Ranked five designs, pitched the hook first, and it's 12 minutes past midnight. Worth it.* |
+---
