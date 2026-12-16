@@ -22,10 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Monday 14 December 2026**
+**Tuesday 15 December 2026**
 
-- 🤖 **2 Claude Code sessions** · 28 prompts · 522k tokens written · 37% of the weekly limit used so far · up past midnight (1 late session) · favourite tool: Bash
-- 🦖 **1 Grok session** · 1 turn · 7.8M tokens · grok-4.7-build
+- 🤖 **5 Claude Code sessions** · 27 prompts · 214k tokens written · 44% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
+- 🦖 **33 Grok sessions** · 28 turns · 9.5M tokens · grok-4.7
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Borrowed Time
+### Pong Intended
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797306021) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797306021) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797306021) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797390154) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797390154) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797390154) |
 |:---:|:---:|:---:|
-| *Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient.* | *The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends.* | *It's 4:50am. I understand ownership now. I just no longer own my sleep schedule.* |
+| *Big Tuesday planned. First, I should quickly check that my AI is actually there.* | *It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure.* | *12:34am. I have built nothing, but I can report with total confidence: we have pong.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

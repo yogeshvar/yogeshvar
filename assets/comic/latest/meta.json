@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-14",
-  "title": "Borrowed Time",
+  "issue": "2026-12-15",
+  "title": "Pong Intended",
   "panels": [
     {
-      "caption": "Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient."
+      "caption": "Big Tuesday planned. First, I should quickly check that my AI is actually there."
     },
     {
-      "caption": "The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends."
+      "caption": "It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure."
     },
     {
-      "caption": "It's 4:50am. I understand ownership now. I just no longer own my sleep schedule."
+      "caption": "12:34am. I have built nothing, but I can report with total confidence: we have pong."
     }
   ]
 }

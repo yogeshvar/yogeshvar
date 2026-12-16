@@ -1,0 +1,15 @@
+{
+  "issue": "2026-12-14",
+  "title": "Borrowed Time",
+  "panels": [
+    {
+      "caption": "Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient."
+    },
+    {
+      "caption": "The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends."
+    },
+    {
+      "caption": "It's 4:50am. I understand ownership now. I just no longer own my sleep schedule."
+    }
+  ]
+}

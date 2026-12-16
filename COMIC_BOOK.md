@@ -110,3 +110,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Sunday plan: design tiny pods a drone can drop into a forest canopy. Easy. Just 3 sessions.* | *My big umbrella idea was lovely. The drone said it could carry roughly a sandwich.* | *Ranked five designs, pitched the hook first, and it's 12 minutes past midnight. Worth it.* |
 ---
+
+## 2026-12-14 — Borrowed Time
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-14/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-14/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-14/3.png) |
+|:---:|:---:|:---:|
+| *Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient.* | *The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends.* | *It's 4:50am. I understand ownership now. I just no longer own my sleep schedule.* |
+---
