@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-15",
-  "title": "Pong Intended",
+  "issue": "2026-12-17",
+  "title": "One Turn to Rule Them All",
   "panels": [
     {
-      "caption": "Big Tuesday planned. First, I should quickly check that my AI is actually there."
+      "caption": "Claude Code sat at zero today, but my weekly limit was already 45% gone. Rude."
     },
     {
-      "caption": "It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure."
+      "caption": "So I went to Grok instead. One session. One turn. Just one, I promised myself."
     },
     {
-      "caption": "12:34am. I have built nothing, but I can report with total confidence: we have pong."
+      "caption": "One turn, 1.4 million tokens, 95 cents. Best-value overachiever I've ever hired."
     }
   ]
 }

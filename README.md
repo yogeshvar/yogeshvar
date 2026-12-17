@@ -22,10 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Tuesday 15 December 2026**
+**Thursday 17 December 2026**
 
-- 🤖 **5 Claude Code sessions** · 27 prompts · 214k tokens written · 44% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
-- 🦖 **33 Grok sessions** · 28 turns · 9.5M tokens · grok-4.7
+- 🦖 **1 Grok session** · 1 turn · 1.5M tokens · grok-4.7-build
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Pong Intended
+### One Turn to Rule Them All
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797390154) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797390154) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797390154) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797488135) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797488135) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797488135) |
 |:---:|:---:|:---:|
-| *Big Tuesday planned. First, I should quickly check that my AI is actually there.* | *It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure.* | *12:34am. I have built nothing, but I can report with total confidence: we have pong.* |
+| *Claude Code sat at zero today, but my weekly limit was already 45% gone. Rude.* | *So I went to Grok instead. One session. One turn. Just one, I promised myself.* | *One turn, 1.4 million tokens, 95 cents. Best-value overachiever I've ever hired.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

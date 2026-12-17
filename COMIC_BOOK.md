@@ -117,3 +117,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Monday plan: finally understand Rust ownership. By building a visual guide. Totally efficient.* | *The borrow checker and I went 28 prompts deep. My glossary now has more entries than my friends.* | *It's 4:50am. I understand ownership now. I just no longer own my sleep schedule.* |
 ---
+
+## 2026-12-15 — Pong Intended
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-15/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-15/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-15/3.png) |
+|:---:|:---:|:---:|
+| *Big Tuesday planned. First, I should quickly check that my AI is actually there.* | *It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure.* | *12:34am. I have built nothing, but I can report with total confidence: we have pong.* |
+---

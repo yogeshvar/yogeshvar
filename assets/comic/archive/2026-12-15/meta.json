@@ -1,0 +1,15 @@
+{
+  "issue": "2026-12-15",
+  "title": "Pong Intended",
+  "panels": [
+    {
+      "caption": "Big Tuesday planned. First, I should quickly check that my AI is actually there."
+    },
+    {
+      "caption": "It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure."
+    },
+    {
+      "caption": "12:34am. I have built nothing, but I can report with total confidence: we have pong."
+    }
+  ]
+}
