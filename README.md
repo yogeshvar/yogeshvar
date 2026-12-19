@@ -22,9 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Thursday 17 December 2026**
+**Friday 18 December 2026**
 
-- 🦖 **1 Grok session** · 1 turn · 1.5M tokens · grok-4.7-build
+- 🤖 **4 Claude Code sessions** · 25 prompts · 201k tokens written · last prompt at 15:39 · favourite tool: Bash
+- 🦖 **4 Grok sessions** · 2 turns · 1.3M tokens · grok-4.7-build
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### One Turn to Rule Them All
+### The Hotel With Infinite Rooms
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797488135) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797488135) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797488135) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797656622) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797656622) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797656622) |
 |:---:|:---:|:---:|
-| *Claude Code sat at zero today, but my weekly limit was already 45% gone. Rude.* | *So I went to Grok instead. One session. One turn. Just one, I promised myself.* | *One turn, 1.4 million tokens, 95 cents. Best-value overachiever I've ever hired.* |
+| *Friday plan: fact-check relativity, a hotel paradox, and Python's origins for teen Shorts. Easy.* | *Four sessions, 25 prompts, and I trimmed a whole AI tool design down to something simple. Growth!* | *Now I wait on the leaner plan to run. Like the infinite hotel: always a room, never a result.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

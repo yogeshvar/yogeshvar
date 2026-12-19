@@ -124,3 +124,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Big Tuesday planned. First, I should quickly check that my AI is actually there.* | *It said pong. But what if that was a fluke? I ran 40 commands to be scientifically sure.* | *12:34am. I have built nothing, but I can report with total confidence: we have pong.* |
 ---
+
+## 2026-12-17 — One Turn to Rule Them All
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-17/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-17/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-17/3.png) |
+|:---:|:---:|:---:|
+| *Claude Code sat at zero today, but my weekly limit was already 45% gone. Rude.* | *So I went to Grok instead. One session. One turn. Just one, I promised myself.* | *One turn, 1.4 million tokens, 95 cents. Best-value overachiever I've ever hired.* |
+---
