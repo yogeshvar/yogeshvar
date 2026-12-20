@@ -131,3 +131,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Claude Code sat at zero today, but my weekly limit was already 45% gone. Rude.* | *So I went to Grok instead. One session. One turn. Just one, I promised myself.* | *One turn, 1.4 million tokens, 95 cents. Best-value overachiever I've ever hired.* |
 ---
+
+## 2026-12-18 — The Hotel With Infinite Rooms
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-18/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-18/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-18/3.png) |
+|:---:|:---:|:---:|
+| *Friday plan: fact-check relativity, a hotel paradox, and Python's origins for teen Shorts. Easy.* | *Four sessions, 25 prompts, and I trimmed a whole AI tool design down to something simple. Growth!* | *Now I wait on the leaner plan to run. Like the infinite hotel: always a room, never a result.* |
+---

@@ -22,10 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Friday 18 December 2026**
+**Saturday 19 December 2026**
 
-- 🤖 **4 Claude Code sessions** · 25 prompts · 201k tokens written · last prompt at 15:39 · favourite tool: Bash
-- 🦖 **4 Grok sessions** · 2 turns · 1.3M tokens · grok-4.7-build
+- 🤖 **3 Claude Code sessions** · 5 prompts · 187k tokens written · 0% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
+- 🦖 **4 Grok sessions** · 6 turns · 1.9M tokens · grok-4.7-build
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### The Hotel With Infinite Rooms
+### The Committee of Robots
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797656622) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797656622) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797656622) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797732210) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797732210) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797732210) |
 |:---:|:---:|:---:|
-| *Friday plan: fact-check relativity, a hotel paradox, and Python's origins for teen Shorts. Easy.* | *Four sessions, 25 prompts, and I trimmed a whole AI tool design down to something simple. Growth!* | *Now I wait on the leaner plan to run. Like the infinite hotel: always a room, never a result.* |
+| *Saturday, 1:23am. I asked a panel of AI agents to debate app ideas. Nobody told them to stop.* | *The winner was a journaling app. I then built a quiz app, charts, and heatmaps. Three sessions deep.* | *Final result: 1.8 million Grok tokens, a journal I never wrote in, and a quiz that finally passes.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
