@@ -22,10 +22,10 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Saturday 19 December 2026**
+**Sunday 20 December 2026**
 
-- 🤖 **3 Claude Code sessions** · 5 prompts · 187k tokens written · 0% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
-- 🦖 **4 Grok sessions** · 6 turns · 1.9M tokens · grok-4.7-build
+- 🤖 **5 Claude Code sessions** · 27 prompts · 376k tokens written · 13% of the weekly limit used so far · up past midnight (3 late sessions) · favourite tool: Bash
+- 🦖 **4 Grok sessions** · 28 turns · 45.8M tokens · grok-4.7-build
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +44,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### The Committee of Robots
+### Match Point at 4:30
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797732210) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797732210) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797732210) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797818614) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797818614) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797818614) |
 |:---:|:---:|:---:|
-| *Saturday, 1:23am. I asked a panel of AI agents to debate app ideas. Nobody told them to stop.* | *The winner was a journaling app. I then built a quiz app, charts, and heatmaps. Three sessions deep.* | *Final result: 1.8 million Grok tokens, a journal I never wrote in, and a quiz that finally passes.* |
+| *Sunday plan: polish the bio-project home page, hit publish, be a person with a weekend.* | *Then came app tweaks, a comparison page and a feature tour. My robot ran Bash 27 times.* | *4:30am: carefully planning what to cut from a very long tennis video. Never once my own day.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

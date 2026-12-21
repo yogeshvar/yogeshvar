@@ -1,0 +1,15 @@
+{
+  "issue": "2026-12-19",
+  "title": "The Committee of Robots",
+  "panels": [
+    {
+      "caption": "Saturday, 1:23am. I asked a panel of AI agents to debate app ideas. Nobody told them to stop."
+    },
+    {
+      "caption": "The winner was a journaling app. I then built a quiz app, charts, and heatmaps. Three sessions deep."
+    },
+    {
+      "caption": "Final result: 1.8 million Grok tokens, a journal I never wrote in, and a quiz that finally passes."
+    }
+  ]
+}

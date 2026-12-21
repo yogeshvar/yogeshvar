@@ -138,3 +138,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Friday plan: fact-check relativity, a hotel paradox, and Python's origins for teen Shorts. Easy.* | *Four sessions, 25 prompts, and I trimmed a whole AI tool design down to something simple. Growth!* | *Now I wait on the leaner plan to run. Like the infinite hotel: always a room, never a result.* |
 ---
+
+## 2026-12-19 — The Committee of Robots
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-19/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-19/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-19/3.png) |
+|:---:|:---:|:---:|
+| *Saturday, 1:23am. I asked a panel of AI agents to debate app ideas. Nobody told them to stop.* | *The winner was a journaling app. I then built a quiz app, charts, and heatmaps. Three sessions deep.* | *Final result: 1.8 million Grok tokens, a journal I never wrote in, and a quiz that finally passes.* |
+---
