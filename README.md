@@ -22,10 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Sunday 20 December 2026**
+**Monday 21 December 2026**
 
-- 🤖 **5 Claude Code sessions** · 27 prompts · 376k tokens written · 13% of the weekly limit used so far · up past midnight (3 late sessions) · favourite tool: Bash
-- 🦖 **4 Grok sessions** · 28 turns · 45.8M tokens · grok-4.7-build
+- 🤖 **1 Claude Code session** · 1 prompt · 12k tokens written · 15% of the weekly limit used so far · last prompt at 11:06 · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -44,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Match Point at 4:30
+### One and Done
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797818614) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797818614) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797818614) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797907429) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797907429) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797907429) |
 |:---:|:---:|:---:|
-| *Sunday plan: polish the bio-project home page, hit publish, be a person with a weekend.* | *Then came app tweaks, a comparison page and a feature tour. My robot ran Bash 27 times.* | *4:30am: carefully planning what to cut from a very long tennis video. Never once my own day.* |
+| *Monday of Christmas week. I bravely typed 1 whole prompt. Pace yourself, champ.* | *My AI then read 1.7 million tokens, while I read the side of a cocoa tin.* | *It ran 2 commands. I took a long lie-down. We really crushed it out there.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
