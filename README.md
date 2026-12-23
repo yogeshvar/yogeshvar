@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Monday 21 December 2026**
+**Tuesday 22 December 2026**
 
-- 🤖 **1 Claude Code session** · 1 prompt · 12k tokens written · 15% of the weekly limit used so far · last prompt at 11:06 · favourite tool: Bash
+- 🤖 **3 Claude Code sessions** · 28 prompts · 380k tokens written · last prompt at 23:40 · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### One and Done
+### Some Assembly Required
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1797907429) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1797907429) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1797907429) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798013209) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798013209) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798013209) |
 |:---:|:---:|:---:|
-| *Monday of Christmas week. I bravely typed 1 whole prompt. Pace yourself, champ.* | *My AI then read 1.7 million tokens, while I read the side of a cocoa tin.* | *It ran 2 commands. I took a long lie-down. We really crushed it out there.* |
+| *Reset the laptop. Only one recovery passphrase stood between me and living in the woods.* | *Rebuilding it piece by piece. My AI ran Bash 23 times. I mostly nodded supportively.* | *23:40. Home at last, everything restored. Except I'm still nudging the status bar one pixel left.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

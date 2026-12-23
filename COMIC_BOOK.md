@@ -152,3 +152,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Sunday plan: polish the bio-project home page, hit publish, be a person with a weekend.* | *Then came app tweaks, a comparison page and a feature tour. My robot ran Bash 27 times.* | *4:30am: carefully planning what to cut from a very long tennis video. Never once my own day.* |
 ---
+
+## 2026-12-21 — One and Done
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-21/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-21/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-21/3.png) |
+|:---:|:---:|:---:|
+| *Monday of Christmas week. I bravely typed 1 whole prompt. Pace yourself, champ.* | *My AI then read 1.7 million tokens, while I read the side of a cocoa tin.* | *It ran 2 commands. I took a long lie-down. We really crushed it out there.* |
+---
