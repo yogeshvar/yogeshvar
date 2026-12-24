@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Tuesday 22 December 2026**
+**Wednesday 23 December 2026**
 
-- 🤖 **3 Claude Code sessions** · 28 prompts · 380k tokens written · last prompt at 23:40 · favourite tool: Bash
+- 🤖 **6 Claude Code sessions** · 30 prompts · 1.2M tokens written · 18% of the weekly limit used so far · up past midnight (4 late sessions) · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Some Assembly Required
+### The Holiday Content Elves
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798013209) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798013209) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798013209) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798077797) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798077797) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798077797) |
 |:---:|:---:|:---:|
-| *Reset the laptop. Only one recovery passphrase stood between me and living in the woods.* | *Rebuilding it piece by piece. My AI ran Bash 23 times. I mostly nodded supportively.* | *23:40. Home at last, everything restored. Except I'm still nudging the status bar one pixel left.* |
+| *Holiday gap on the channel. So naturally I decided to audit the entire back catalog first.* | *Then the robots sorted 139 clips while I supervised. Supervising is very tiring.* | *4:10am: a dozen clips queued for tonight. The channel is rested. I am not.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

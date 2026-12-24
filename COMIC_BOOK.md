@@ -159,3 +159,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Monday of Christmas week. I bravely typed 1 whole prompt. Pace yourself, champ.* | *My AI then read 1.7 million tokens, while I read the side of a cocoa tin.* | *It ran 2 commands. I took a long lie-down. We really crushed it out there.* |
 ---
+
+## 2026-12-22 — Some Assembly Required
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-22/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-22/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-22/3.png) |
+|:---:|:---:|:---:|
+| *Reset the laptop. Only one recovery passphrase stood between me and living in the woods.* | *Rebuilding it piece by piece. My AI ran Bash 23 times. I mostly nodded supportively.* | *23:40. Home at last, everything restored. Except I'm still nudging the status bar one pixel left.* |
+---
