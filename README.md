@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Wednesday 23 December 2026**
+**Thursday 24 December 2026**
 
-- 🤖 **6 Claude Code sessions** · 30 prompts · 1.2M tokens written · 18% of the weekly limit used so far · up past midnight (4 late sessions) · favourite tool: Bash
+- 🤖 **7 Claude Code sessions** · 13 prompts · 543k tokens written · 19% of the weekly limit used so far · up past midnight (1 late session) · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### The Holiday Content Elves
+### The Nightmare Before DNS
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798077797) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798077797) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798077797) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798164184) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798164184) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798164184) |
 |:---:|:---:|:---:|
-| *Holiday gap on the channel. So naturally I decided to audit the entire back catalog first.* | *Then the robots sorted 139 clips while I supervised. Supervising is very tiring.* | *4:10am: a dozen clips queued for tonight. The channel is rested. I am not.* |
+| *Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed.* | *38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious.* | *It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

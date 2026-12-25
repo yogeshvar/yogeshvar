@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-23",
-  "title": "The Holiday Content Elves",
+  "issue": "2026-12-24",
+  "title": "The Nightmare Before DNS",
   "panels": [
     {
-      "caption": "Holiday gap on the channel. So naturally I decided to audit the entire back catalog first."
+      "caption": "Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed."
     },
     {
-      "caption": "Then the robots sorted 139 clips while I supervised. Supervising is very tiring."
+      "caption": "38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious."
     },
     {
-      "caption": "4:10am: a dozen clips queued for tonight. The channel is rested. I am not."
+      "caption": "It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt."
     }
   ]
 }

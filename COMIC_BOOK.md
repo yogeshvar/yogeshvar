@@ -166,3 +166,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Reset the laptop. Only one recovery passphrase stood between me and living in the woods.* | *Rebuilding it piece by piece. My AI ran Bash 23 times. I mostly nodded supportively.* | *23:40. Home at last, everything restored. Except I'm still nudging the status bar one pixel left.* |
 ---
+
+## 2026-12-23 — The Holiday Content Elves
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-23/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-23/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-23/3.png) |
+|:---:|:---:|:---:|
+| *Holiday gap on the channel. So naturally I decided to audit the entire back catalog first.* | *Then the robots sorted 139 clips while I supervised. Supervising is very tiring.* | *4:10am: a dozen clips queued for tonight. The channel is rested. I am not.* |
+---
