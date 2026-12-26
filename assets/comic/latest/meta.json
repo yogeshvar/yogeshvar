@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-24",
-  "title": "The Nightmare Before DNS",
+  "issue": "2026-12-25",
+  "title": "Silent Night, Signed Out",
   "panels": [
     {
-      "caption": "Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed."
+      "caption": "Christmas plan: go viral. But responsibly, with one tiny test first."
     },
     {
-      "caption": "38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious."
+      "caption": "51 Bash calls later, my tiny test had a star, a schedule and a duplicate check."
     },
     {
-      "caption": "It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt."
+      "caption": "Then upload asked me to sign in. Santa breaks into houses with less verification."
     }
   ]
 }

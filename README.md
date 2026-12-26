@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Thursday 24 December 2026**
+**Friday 25 December 2026**
 
-- 🤖 **7 Claude Code sessions** · 13 prompts · 543k tokens written · 19% of the weekly limit used so far · up past midnight (1 late session) · favourite tool: Bash
+- 🤖 **10 Claude Code sessions** · 24 prompts · 929k tokens written · 21% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### The Nightmare Before DNS
+### Silent Night, Signed Out
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798164184) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798164184) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798164184) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798250637) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798250637) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798250637) |
 |:---:|:---:|:---:|
-| *Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed.* | *38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious.* | *It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt.* |
+| *Christmas plan: go viral. But responsibly, with one tiny test first.* | *51 Bash calls later, my tiny test had a star, a schedule and a duplicate check.* | *Then upload asked me to sign in. Santa breaks into houses with less verification.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*

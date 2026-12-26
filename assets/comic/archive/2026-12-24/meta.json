@@ -1,0 +1,15 @@
+{
+  "issue": "2026-12-24",
+  "title": "The Nightmare Before DNS",
+  "panels": [
+    {
+      "caption": "Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed."
+    },
+    {
+      "caption": "38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious."
+    },
+    {
+      "caption": "It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt."
+    }
+  ]
+}

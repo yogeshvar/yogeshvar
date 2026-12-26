@@ -173,3 +173,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Holiday gap on the channel. So naturally I decided to audit the entire back catalog first.* | *Then the robots sorted 139 clips while I supervised. Supervising is very tiring.* | *4:10am: a dozen clips queued for tonight. The channel is rested. I am not.* |
 ---
+
+## 2026-12-24 — The Nightmare Before DNS
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-24/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-24/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-24/3.png) |
+|:---:|:---:|:---:|
+| *Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed.* | *38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious.* | *It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt.* |
+---
