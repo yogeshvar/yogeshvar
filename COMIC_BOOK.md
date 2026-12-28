@@ -180,3 +180,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Christmas Eve, and one website won't load. Clearly the ad blocker's fault. Case closed.* | *38 Bash commands later, I'd moved on to interrogating the router. It blinked. Suspicious.* | *It was DNS. The router has accepted my apology, but it's keeping the present AND the receipt.* |
 ---
+
+## 2026-12-25 — Silent Night, Signed Out
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-25/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-25/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-25/3.png) |
+|:---:|:---:|:---:|
+| *Christmas plan: go viral. But responsibly, with one tiny test first.* | *51 Bash calls later, my tiny test had a star, a schedule and a duplicate check.* | *Then upload asked me to sign in. Santa breaks into houses with less verification.* |
+---

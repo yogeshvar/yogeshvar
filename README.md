@@ -22,18 +22,18 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Friday 25 December 2026**
+**Sunday 27 December 2026**
 
-- 🤖 **10 Claude Code sessions** · 24 prompts · 929k tokens written · 21% of the weekly limit used so far · up past midnight (2 late sessions) · favourite tool: Bash
+- 🤖 **1 Claude Code session** · 4 prompts · 27k tokens written · 2% of the weekly limit used so far · last prompt at 20:10 · favourite tool: app_batch
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
 
 <!-- POSTS_START -->
+- [Is Blood Gonna Be on Our Hands?](https://yogeshvar.github.io/posts/is-blood-gonna-be-on-our-hands.html)
+- [I Built a Second Brain for Claude, ChatGPT and Gemini](https://yogeshvar.github.io/posts/my-brain-server.html)
 - [Pullshelf: A Little Shelf for My Mac](https://yogeshvar.github.io/posts/perch-a-little-shelf-for-my-mac.html)
 - [My Home AI Assistant: How My Hermes Setup Works](https://yogeshvar.github.io/posts/my-home-ai-assistant-hermes-setup.html)
-- [Open-Jev MCP: Every Prompt Gets a Second Opinion](https://yogeshvar.github.io/posts/open-jev-mcp-every-prompt-gets-a-second-opinion.html)
-- [From Cursor to Claude Code](https://yogeshvar.github.io/posts/from-cursor-to-claude-code.html)
 
 [More on the blog →](https://yogeshvar.github.io)
 <!-- POSTS_END -->
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Silent Night, Signed Out
+### Just One Tiny Thing
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798250637) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798250637) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798250637) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798423266) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798423266) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798423266) |
 |:---:|:---:|:---:|
-| *Christmas plan: go viral. But responsibly, with one tiny test first.* | *51 Bash calls later, my tiny test had a star, a schedule and a duplicate check.* | *Then upload asked me to sign in. Santa breaks into houses with less verification.* |
+| *Holiday Sunday. I'll just ask my AI one tiny thing, then get back to doing nothing.* | *It read 5 million tokens, clicking around and snapping screenshots. I supervised horizontally.* | *I called it a night, utterly spent. Weekly limit used: 2%. The robot hadn't even warmed up.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
