@@ -187,3 +187,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Christmas plan: go viral. But responsibly, with one tiny test first.* | *51 Bash calls later, my tiny test had a star, a schedule and a duplicate check.* | *Then upload asked me to sign in. Santa breaks into houses with less verification.* |
 ---
+
+## 2026-12-27 — Just One Tiny Thing
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-27/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-27/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-27/3.png) |
+|:---:|:---:|:---:|
+| *Holiday Sunday. I'll just ask my AI one tiny thing, then get back to doing nothing.* | *It read 5 million tokens, clicking around and snapping screenshots. I supervised horizontally.* | *I called it a night, utterly spent. Weekly limit used: 2%. The robot hadn't even warmed up.* |
+---

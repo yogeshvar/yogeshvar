@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Sunday 27 December 2026**
+**Monday 28 December 2026**
 
-- 🤖 **1 Claude Code session** · 4 prompts · 27k tokens written · 2% of the weekly limit used so far · last prompt at 20:10 · favourite tool: app_batch
+- 🤖 **1 Claude Code session** · 7 prompts · 500k tokens written · 16% of the weekly limit used so far · last prompt at 13:07 · favourite tool: Bash
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Just One Tiny Thing
+### Victory Lap, Pending
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798423266) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798423266) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798423266) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798509667) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798509667) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798509667) |
 |:---:|:---:|:---:|
-| *Holiday Sunday. I'll just ask my AI one tiny thing, then get back to doing nothing.* | *It read 5 million tokens, clicking around and snapping screenshots. I supervised horizontally.* | *I called it a night, utterly spent. Weekly limit used: 2%. The robot hadn't even warmed up.* |
+| *Redesigned the app, new icon, new name. Fresh start! How hard could Siri be?* | *Siri and I wrestled until the evals passed. Then came rounds of grading replies. So many rounds.* | *Took my victory lap with only 16% of my weekly limit gone. The final test would like a word.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
