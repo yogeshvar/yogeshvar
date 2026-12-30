@@ -1,15 +1,15 @@
 {
-  "issue": "2026-12-28",
-  "title": "Victory Lap, Pending",
+  "issue": "2026-12-29",
+  "title": "The Great Tidy of Nothing",
   "panels": [
     {
-      "caption": "Redesigned the app, new icon, new name. Fresh start! How hard could Siri be?"
+      "caption": "A stray command left my folder full of empty junk. Surely I didn't do that. (I did that.)"
     },
     {
-      "caption": "Siri and I wrestled until the evals passed. Then came rounds of grading replies. So many rounds."
+      "caption": "I sent one prompt. My AI read 193,963 tokens, like it was checking a will for hidden heirs."
     },
     {
-      "caption": "Took my victory lap with only 16% of my weekly limit gone. The final test would like a word."
+      "caption": "Clutter gone, important bits safe. I celebrated by making a new folder called nothing at all."
     }
   ]
 }

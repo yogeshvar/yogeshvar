@@ -194,3 +194,10 @@ The [profile README](README.md) shows the **latest** strip. Earlier strips are b
 |:---:|:---:|:---:|
 | *Holiday Sunday. I'll just ask my AI one tiny thing, then get back to doing nothing.* | *It read 5 million tokens, clicking around and snapping screenshots. I supervised horizontally.* | *I called it a night, utterly spent. Weekly limit used: 2%. The robot hadn't even warmed up.* |
 ---
+
+## 2026-12-28 — Victory Lap, Pending
+
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-28/1.png) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-28/2.png) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/archive/2026-12-28/3.png) |
+|:---:|:---:|:---:|
+| *Redesigned the app, new icon, new name. Fresh start! How hard could Siri be?* | *Siri and I wrestled until the evals passed. Then came rounds of grading replies. So many rounds.* | *Took my victory lap with only 16% of my weekly limit gone. The final test would like a word.* |
+---

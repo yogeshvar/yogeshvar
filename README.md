@@ -22,9 +22,9 @@
 ## 🤖 My day with AI assistants
 
 <!-- THIS_WEEK_START -->
-**Monday 28 December 2026**
+**Tuesday 29 December 2026**
 
-- 🤖 **1 Claude Code session** · 7 prompts · 500k tokens written · 16% of the weekly limit used so far · last prompt at 13:07 · favourite tool: Bash
+- 🤖 **1 Claude Code session** · 1 prompt · 1k tokens written · last prompt at 14:01
 <!-- THIS_WEEK_END -->
 
 ## ✍️ Latest writing
@@ -43,11 +43,11 @@
 A strip about my day, drawn every evening: Claude writes the joke from how I used my AI tools and what I was up to, Gemini draws it.
 
 <!-- COMIC_STORY_START -->
-### Victory Lap, Pending
+### The Great Tidy of Nothing
 
-| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798509667) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798509667) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798509667) |
+| ![Panel 1](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/1.png?v=1798638717) | ![Panel 2](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/2.png?v=1798638717) | ![Panel 3](https://raw.githubusercontent.com/yogeshvar/yogeshvar/master/assets/comic/latest/3.png?v=1798638717) |
 |:---:|:---:|:---:|
-| *Redesigned the app, new icon, new name. Fresh start! How hard could Siri be?* | *Siri and I wrestled until the evals passed. Then came rounds of grading replies. So many rounds.* | *Took my victory lap with only 16% of my weekly limit gone. The final test would like a word.* |
+| *A stray command left my folder full of empty junk. Surely I didn't do that. (I did that.)* | *I sent one prompt. My AI read 193,963 tokens, like it was checking a will for hidden heirs.* | *Clutter gone, important bits safe. I celebrated by making a new folder called nothing at all.* |
 <!-- COMIC_STORY_END -->
 
 *Every earlier strip → [COMIC_BOOK.md](COMIC_BOOK.md)*
